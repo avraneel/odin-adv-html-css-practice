@@ -1,0 +1,44 @@
+.rotate-by-deg {
+  transform: rotate(45deg);
+}
+
+.rotate-by-rad {
+  transform: rotate(-1rad);
+}
+
+.rotate-by-turn {
+  transform: rotate(0.3turn);
+}
+
+div,
+p {
+  margin-bottom: 60px;
+}
+
+.scale-x {
+  transform: scaleX(0.25);
+}
+
+.scale-y {
+  transform: scaleY(1.5);
+}
+
+.scale-xy {
+  transform: scale(0.25, 1.5);
+}
+
+.skewX {
+  transform: skewX(45deg);
+}
+
+.skewY {
+  transform: skewY(-0.5rad);
+}
+
+.skewXY {
+  transform: skew(45deg, -0.5rad);
+}
+
+.skewTurn {
+  transform: skew(0.3turn);
+}
